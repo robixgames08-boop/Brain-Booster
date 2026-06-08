@@ -13,10 +13,10 @@ app.use(cors({
 }));
 
 // firebase
-const serviceAccount = require("./BrainBoosterfirebase.json");
-admin.initializeApp({
-  credential: admin.credential.cert(serviceAccount)
-});
+// const serviceAccount = require("./BrainBoosterfirebase.json");
+// admin.initializeApp({
+//   credential: admin.credential.cert(serviceAccount)
+// });
 
 
 // DB
