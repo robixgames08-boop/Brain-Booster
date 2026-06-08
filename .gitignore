@@ -1,0 +1,19 @@
+# Dependency directories
+node_modules/
+jspm_packages/
+
+# Environment variables
+.env
+.env.local
+
+# Security/Keys
+id_ed25519
+id_ed25519.pub
+
+# Debug logs
+npm-debug.log*
+yarn-debug.log*
+BrainBoosterfirebase.json
+# OS files
+.DS_Store
+Thumbs.db
